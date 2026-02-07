@@ -14,7 +14,7 @@ This GitHub organization is home to our open science efforts:
 - 🧠 **Open tutorials & presentations** – Hands-on introductions to electron imaging, diffraction, and phase retrieval.  
 - 💻 **Open-source codes** – Simulation and reconstruction tools for electron scattering and diffractive imaging.    
 - 📄 **Open-access manuscripts & data** – Reproducible analysis code and figures accompanying our publications.  
-- 🌐 **Website content** – The source for our [lab website](https://curiousbeams.github.io/) (coming soon!).
+- 🌐 **Website content** – The source for our [lab website](https://cbl.curve.space/) (coming soon!).
 
 ---
 
@@ -24,4 +24,4 @@ We’re always curious about new ideas, collaborations, and contributions.
 If you’re interested in working with us, using our tools, or building upon our methods:
 
 - Open an issue or start a discussion in the relevant repository.
-- Reach out directly via email (see the [lab website](https://curiousbeams.github.io/) for contact details).
+- Reach out directly via email (see the [lab website](https://cbl.curve.space/) for contact details).
