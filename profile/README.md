@@ -14,7 +14,7 @@ This GitHub organization is home to our open science efforts:
 - 🧠 **Open tutorials & presentations** – Hands-on introductions to electron imaging, diffraction, and phase retrieval.  
 - 💻 **Open-source codes** – Simulation and reconstruction tools for electron scattering and diffractive imaging.    
 - 📄 **Open-access manuscripts & data** – Reproducible analysis code and figures accompanying our publications.  
-- 🌐 **Website content** – The source for our [lab website](https://cbl.curve.space/) (coming soon!).
+- 🌐 **Website content** – The source for our [lab website](https://cbl.curve.space/).
 
 ---
 
